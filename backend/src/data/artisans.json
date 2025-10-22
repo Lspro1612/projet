@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Atelier Bois & Lumière",
+    "category": "batiment",
+    "speciality": "Menuiserie écologique",
+    "city": "Lyon",
+    "department": "Rhône",
+    "email": "contact@boisetlumiere.fr",
+    "phone": "+33472000000",
+    "website": "https://boisetlumiere.fr",
+    "description": "Menuisiers passionnés par les essences locales et les projets basse consommation.",
+    "services": ["Création sur-mesure", "Isolation biosourcée", "Restauration de patrimoine"],
+    "commitments": [
+      "Certification RGE Eco-Artisan",
+      "Utilisation de bois issu de forêts gérées durablement",
+      "Déchets valorisés à 95%"
+    ],
+    "gallery": [
+      { "url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e", "alt": "Escalier en bois sur mesure" },
+      { "url": "https://images.unsplash.com/photo-1489515217757-5fd1be406fef", "alt": "Atelier de menuiserie" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Solstice Énergie",
+    "category": "services",
+    "speciality": "Installation photovoltaïque",
+    "city": "Grenoble",
+    "department": "Isère",
+    "email": "bonjour@solstice-energie.fr",
+    "phone": "+33476000000",
+    "website": "https://solstice-energie.fr",
+    "description": "Spécialistes de la transition énergétique pour les particuliers et petites entreprises.",
+    "services": ["Audit énergétique", "Pose de panneaux solaires", "Maintenance"],
+    "commitments": [
+      "Charte régionale transition énergétique",
+      "Suivi personnalisé post-installation",
+      "Service client disponible 7j/7"
+    ],
+    "gallery": [
+      { "url": "https://images.unsplash.com/photo-1509395176047-4a66953fd231", "alt": "Installation de panneaux solaires" },
+      { "url": "https://images.unsplash.com/photo-1505735457-97e9d48420f6", "alt": "Technicien solaire" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Les Papilles de Jeanne",
+    "category": "alimentation",
+    "speciality": "Traiteur locavore",
+    "city": "Clermont-Ferrand",
+    "department": "Puy-de-Dôme",
+    "email": "contact@lespapillesdejeanne.fr",
+    "phone": "+33473000000",
+    "website": "https://lespapillesdejeanne.fr",
+    "description": "Traiteur artisanal travaillant exclusivement avec des producteurs auvergnats.",
+    "services": ["Cocktails & réceptions", "Repas d'entreprise", "Menus saisonniers"],
+    "commitments": [
+      "Produits 100% régionaux",
+      "Circuit court garanti",
+      "Emballages compostables"
+    ],
+    "gallery": [
+      { "url": "https://images.unsplash.com/photo-1525755662778-989d0524087e", "alt": "Buffet traiteur" },
+      { "url": "https://images.unsplash.com/photo-1540189549336-e6e99c3679fe", "alt": "Cuisine professionnelle" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Forge & Design",
+    "category": "fabrication",
+    "speciality": "Ferronnerie d'art",
+    "city": "Saint-Étienne",
+    "department": "Loire",
+    "email": "bonjour@forge-design.fr",
+    "phone": "+33477000000",
+    "website": "https://forge-design.fr",
+    "description": "Ferronnerie contemporaine pour l'habitat et l'espace public.",
+    "services": ["Escaliers métalliques", "Mobilier sur-mesure", "Restaurations patrimoniales"],
+    "commitments": [
+      "Entreprise du Patrimoine Vivant",
+      "Production locale dans nos ateliers",
+      "Acier recyclé à 70%"
+    ],
+    "gallery": [
+      { "url": "https://images.unsplash.com/photo-1517433456452-f9633a875f6f", "alt": "Artisan forgeron" },
+      { "url": "https://images.unsplash.com/photo-1503387762-592deb58ef4e", "alt": "Structure métallique design" }
+    ]
+  }
+]

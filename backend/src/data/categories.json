@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "batiment",
+    "name": "Bâtiment",
+    "description": "Construction, rénovation, gros œuvre et second œuvre pour vos projets immobiliers."
+  },
+  {
+    "slug": "services",
+    "name": "Services",
+    "description": "Services à la personne, entretien, réparation et accompagnement du quotidien."
+  },
+  {
+    "slug": "fabrication",
+    "name": "Fabrication",
+    "description": "Métiers d'art et fabrication locale : artisans créateurs et ateliers d'exception."
+  },
+  {
+    "slug": "alimentation",
+    "name": "Alimentation",
+    "description": "Producteurs, traiteurs et artisans des métiers de bouche pour des produits régionaux."
+  }
+]
